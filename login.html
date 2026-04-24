@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>MegaCart Login</title>
+    <style>
+        /* Add your CSS styling here */
+        body{
+            background-color: lime;
+        }
+        #loginForm{
+            text-align: center;
+        }
+        a,p,h2{
+            text-align: center;
+        }
+        a.blue-link {
+            color: blue;
+            text-decoration: underline;
+        }
+        .center-link {
+           text-align: center;
+        }
+    </style>
+</head>
+<body>
+    <h2>The Mega Cart</h2>
+    <form id="loginForm">
+        <label for="username">Enter Username:</label>
+        <input type="text" id="username" name="username" required>
+        <br>
+        <label for="password">Enter Password:</label>
+        <input type="password" id="password" name="password" required>
+        <br>
+        <button type="submit">Login</button>
+    </form>
+    <div class="center-link">
+        <p>New user?</p>
+        <a href="signup.html" class="blue-link">Sign up here</a>
+    </div>
+    <p id="loginError" style="color:red;"></p>
+    <script src="login.js"></script>
+</body>
+</html>

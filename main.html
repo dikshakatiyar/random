@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>MegaCart Main</title>
+     <style>
+        /* General styles for blue links */
+a.blue-link {
+    color: blue;
+    text-decoration: underline;
+}
+
+a.blue-link:hover {
+    color: darkblue;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: lime;
+}
+
+header {
+    display: flex;
+    justify-content: space-between;
+    margin: 10px;
+}
+
+.date-display {
+    font-size: 1em;
+}
+
+#categories {
+    display: flex;
+    flex-wrap: wrap;
+    list-style-type: none;
+    padding: 0;
+}
+
+#categories li {
+    margin: 20px;
+    text-align: center;
+}
+
+#categories img {
+    width: 150px;
+    height: 150px;
+    cursor: pointer;
+}
+
+#viewCart {
+    display: block;
+    margin: 20px auto;
+    padding: 10px 20px;
+}
+
+    </style>
+</head>
+<body>
+    <header>
+        <a href="#" id="logout" class="blue-link">Logout</a>
+        <span id="date" class="date-display"></span>
+    </header>
+    <h2 id="welcomeMessage"></h2>
+    <ul id="categories">
+        <li>
+            <img src="images/images/clothing.jpg" alt="Clothing" data-name="Clothing" data-cost="29.99" data-delivery="3">
+            <p>Clothing</p>
+        </li>
+        <li>
+            <img src="images/images/beauty-health.jpg" alt="Beauty and Health" data-name="Beauty and Health" data-cost="19.99" data-delivery="5">
+            <p>Beauty and Health</p>
+        </li>
+        <li>
+            <img src="images/images/footwear.jpg" alt="Footwear" data-name="Footwear" data-cost="49.99" data-delivery="2">
+            <p>Footwear</p>
+        </li>
+        <li>
+            <img src="images/images/school-bags.jpg" alt="School Bags" data-name="School Bags" data-cost="39.99" data-delivery="7">
+            <p>School Bags</p>
+        </li>
+    </ul>
+    <button id="viewCart">Click Here to View Cart</button>
+    <script src="main.js"></script>
+</body>
+</html>

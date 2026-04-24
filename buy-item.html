@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>MegaCart Cart</title>
+    <style>
+        /* General styles for blue links */
+a.blue-link {
+    color: blue;
+    text-decoration: underline;
+}
+
+a.blue-link:hover {
+    color: darkblue;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: lime;
+}
+
+header {
+    display: flex;
+    justify-content: space-between;
+    margin: 10px;
+}
+
+.date-display {
+    font-size: 1em;
+}
+
+#cartItems {
+    list-style-type: none;
+    padding: 0;
+}
+
+#cartItems li {
+    margin: 20px;
+    text-align: center;
+}
+
+.center-link {
+    text-align: center;
+    margin-top: 10px;
+}
+h2,h3{
+    text-align: center;
+}
+
+    </style>
+</head>
+<body>
+    <header>
+        <a href="#" id="logout" class="blue-link">Logout</a>
+        <span id="date" class="date-display"></span>
+    </header>
+    <h2>Your Cart</h2>
+    <h3>Dear user1 here are the items in your cart</h3>
+    <ul id="cartItems"></ul>
+    <p id="totalCost"></p>
+    <div class="center-link">
+        <a href="main.html" class="blue-link">Continue Shopping</a>
+    </div>
+    <script src="buy-item.js"></script>
+</body>
+</html>
